@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Generated Bismark coverage files — reproduced by generate_demo_data.py
+data/*.bismark.cov
+data/counts.csv
+data/metadata.csv
+
+# Results — reproduced by running the pipeline
+results/
